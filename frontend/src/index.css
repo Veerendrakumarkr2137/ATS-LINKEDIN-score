@@ -1,16 +1,90 @@
-/* frontend/src/index.css (you already had a nice theme; keep it) */
-:root {
-  --bg: #0f0a1f;
-  --text: #fef5ff;
-  --accent: #ff69b4;
-  --muted: #c6b4d6;
-  --border: #3a2f55;
-  --radius-lg: 12px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-body { margin:0; font-family: Inter, system-ui, Arial; background: radial-gradient(circle at top, #301252, #090313); color:var(--text); }
-.main { padding: 1.5rem; max-width: 1080px; margin: 0 auto; }
-.navbar { display:flex; justify-content:space-between; padding:1rem; background: linear-gradient(90deg,#2a163e,#3b173f,#ff69b4); }
-.card { background: rgba(0,0,0,0.28); padding:1rem; border-radius:12px; border:1px solid var(--border); margin:1rem 0; }
-.form input, .form textarea { width:100%; padding:8px; border-radius:8px; background: rgba(255,255,255,0.04); border:1px solid var(--border); color:var(--text); }
-.btn-primary { background: linear-gradient(135deg, #ff8fcf, #ff69b4); border:none; padding:8px 12px; border-radius:999px; cursor:pointer; }
-.error-box { background: rgba(255,107,129,0.08); padding:8px; border-radius:8px; color:#ffcdd4; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #222831;
+  color: #EEEEEE;
+}
+
+/* Navbar */
+.nav {
+  background: #393E46;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  align-items: center;
+}
+
+.nav h2 {
+  color: #00ADB5;
+}
+
+.nav a {
+  color: #EEEEEE;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #00ADB5;
+}
+
+/* Page Layout */
+.page {
+  padding: 50px;
+  text-align: center;
+}
+
+/* Card */
+.card {
+  background: #393E46;
+  padding: 25px;
+  width: 350px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Input */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #222831;
+  color: #EEEEEE;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #00ADB5;
+  color: #222831;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #01949b;
+}
+
+/* Result Box */
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #393E46;
+  border-radius: 8px;
+}

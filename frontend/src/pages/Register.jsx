@@ -1,24 +1,25 @@
 import { useState } from "react";
-import API from "../api/api";
+import { registerUser } from "../api";
 
 export default function Register() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [data, setData] = useState({});
 
-  const submit = async (e) => {
-    e.preventDefault();
-    await API.post("/api/auth/register", { name, email, password });
-    alert("Registered Successfully");
+  const handleRegister = async () => {
+    await registerUser(data);
+    alert("Registered!");
   };
 
   return (
-    <form className="page" onSubmit={submit}>
-      <h2>Register</h2>
-      <input placeholder="Name" onChange={e => setName(e.target.value)} />
-      <input placeholder="Email" onChange={e => setEmail(e.target.value)} />
-      <input type="password" placeholder="Password" onChange={e => setPassword(e.target.value)} />
-      <button>Create Account</button>
-    </form>
+    <div className="container">
+      <div className="card">
+        <h2>Register</h2>
+
+        <input className="input" placeholder="Name" onChange={e => setData({...data, name:e.target.value})}/>
+        <input className="input" placeholder="Email" onChange={e => setData({...data, email:e.target.value})}/>
+        <input className="input" placeholder="Password" type="password" onChange={e => setData({...data, password:e.target.value})}/>
+
+        <button className="btn" onClick={handleRegister}>Register</button>
+      </div>
+    </div>
   );
 }

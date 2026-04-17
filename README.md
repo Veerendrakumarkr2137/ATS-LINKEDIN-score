@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+# AtsLinkedIn
+=======
 # 🚀 ATS + LinkedIn Analyzer (MERN Full-Stack Project)
 
 A full-stack MERN application that analyzes **Resumes (PDF/DOCX)** and **LinkedIn profile content**, calculates ATS scores, identifies missing keywords, and provides optimization suggestions.  
@@ -148,9 +151,6 @@ The ATS scoring engine checks:
 
 ### Images
 <<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> 63f6215e (changes)
 
 ***1. LOGIN PAGE***
 ![image alt](https://github.com/Veerendrakumarkr2137/ATS-LinkedIn/blob/main/Login%20page.png)
@@ -181,3 +181,4 @@ GitHub: https://github.com/Veerendrakumarkr2137
 ## ⭐ If you like this project  
 Please give it a **GitHub star ⭐**  
 
+>>>>>>> 8d352f6c (Initial commit)

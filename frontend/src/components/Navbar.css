@@ -1,0 +1,35 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #393E46;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar h2 {
+  color: #00ADB5;
+}
+
+.links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #EEEEEE;
+  position: relative;
+}
+
+.links a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: #00ADB5;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.links a:hover::after {
+  width: 100%;
+}

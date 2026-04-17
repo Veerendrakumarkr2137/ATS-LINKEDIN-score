@@ -8,6 +8,11 @@ export const loginUser = async (data) => {
   return res.data;
 };
 
+export const googleLoginUser = async (tokenId) => {
+  const res = await API.post("/auth/google", { tokenId });
+  return res.data;
+};
+
 export const registerUser = async (data) => {
   const res = await API.post("/auth/register", data);
   return res.data;

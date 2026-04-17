@@ -9,7 +9,6 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import ResumeAnalyzer from "./pages/ResumeAnalyzer";
 import LinkedInAnalyzer from "./pages/LinkedInAnalyzer";
-import "./App.css";
 import "./index.css";
 
 function App() {

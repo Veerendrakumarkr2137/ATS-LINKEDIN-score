@@ -1,12 +1,9 @@
 import axios from "axios";
-import { loginUser } from "../api";
-
-
 const API = axios.create({
   baseURL: "https://ats-linkedin.onrender.com/api"
 });
 
-export const LoginUser = async (data) => {
+export const loginUser = async (data) => {
   const res = await API.post("/auth/login", data);
   return res.data;
 };
